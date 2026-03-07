@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\csgof\\source\\repos\\Practical1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{50E91D30-F4DB-4C69-8EF6-660114FEAA91}|Practical1\\Practical1.csproj|c:\\users\\csgof\\source\\repos\\practical1\\practical1\\ex6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50E91D30-F4DB-4C69-8EF6-660114FEAA91}|Practical1\\Practical1.csproj|solutionrelative:practical1\\ex6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50E91D30-F4DB-4C69-8EF6-660114FEAA91}|Practical1\\Practical1.csproj|c:\\users\\csgof\\source\\repos\\practical1\\practical1\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50E91D30-F4DB-4C69-8EF6-660114FEAA91}|Practical1\\Practical1.csproj|solutionrelative:practical1\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50E91D30-F4DB-4C69-8EF6-660114FEAA91}|Practical1\\Practical1.csproj|c:\\users\\csgof\\source\\repos\\practical1\\practical1\\ex4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50E91D30-F4DB-4C69-8EF6-660114FEAA91}|Practical1\\Practical1.csproj|solutionrelative:practical1\\ex4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50E91D30-F4DB-4C69-8EF6-660114FEAA91}|Practical1\\Practical1.csproj|c:\\users\\csgof\\source\\repos\\practical1\\practical1\\ex1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50E91D30-F4DB-4C69-8EF6-660114FEAA91}|Practical1\\Practical1.csproj|solutionrelative:practical1\\ex1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50E91D30-F4DB-4C69-8EF6-660114FEAA91}|Practical1\\Practical1.csproj|c:\\users\\csgof\\source\\repos\\practical1\\practical1\\ex3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50E91D30-F4DB-4C69-8EF6-660114FEAA91}|Practical1\\Practical1.csproj|solutionrelative:practical1\\ex3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50E91D30-F4DB-4C69-8EF6-660114FEAA91}|Practical1\\Practical1.csproj|c:\\users\\csgof\\source\\repos\\practical1\\practical1\\ex2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50E91D30-F4DB-4C69-8EF6-660114FEAA91}|Practical1\\Practical1.csproj|solutionrelative:practical1\\ex2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Ex6.cs",
+              "DocumentMoniker": "C:\\Users\\csgof\\source\\repos\\Practical1\\Practical1\\Ex6.cs",
+              "RelativeDocumentMoniker": "Practical1\\Ex6.cs",
+              "ToolTip": "C:\\Users\\csgof\\source\\repos\\Practical1\\Practical1\\Ex6.cs",
+              "RelativeToolTip": "Practical1\\Ex6.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA+wCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T08:08:03.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Logger.cs",
+              "DocumentMoniker": "C:\\Users\\csgof\\source\\repos\\Practical1\\Practical1\\Logger.cs",
+              "RelativeDocumentMoniker": "Practical1\\Logger.cs",
+              "ToolTip": "C:\\Users\\csgof\\source\\repos\\Practical1\\Practical1\\Logger.cs",
+              "RelativeToolTip": "Practical1\\Logger.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAgwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T07:47:12.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Ex4.cs",
+              "DocumentMoniker": "C:\\Users\\csgof\\source\\repos\\Practical1\\Practical1\\Ex4.cs",
+              "RelativeDocumentMoniker": "Practical1\\Ex4.cs",
+              "ToolTip": "C:\\Users\\csgof\\source\\repos\\Practical1\\Practical1\\Ex4.cs",
+              "RelativeToolTip": "Practical1\\Ex4.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwBwAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T07:35:10.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Ex3.cs",
+              "DocumentMoniker": "C:\\Users\\csgof\\source\\repos\\Practical1\\Practical1\\Ex3.cs",
+              "RelativeDocumentMoniker": "Practical1\\Ex3.cs",
+              "ToolTip": "C:\\Users\\csgof\\source\\repos\\Practical1\\Practical1\\Ex3.cs",
+              "RelativeToolTip": "Practical1\\Ex3.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAowCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T17:56:18.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Ex2.cs",
+              "DocumentMoniker": "C:\\Users\\csgof\\source\\repos\\Practical1\\Practical1\\Ex2.cs",
+              "RelativeDocumentMoniker": "Practical1\\Ex2.cs",
+              "ToolTip": "C:\\Users\\csgof\\source\\repos\\Practical1\\Practical1\\Ex2.cs",
+              "RelativeToolTip": "Practical1\\Ex2.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAkwBoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:35:06.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Ex1.cs",
+              "DocumentMoniker": "C:\\Users\\csgof\\source\\repos\\Practical1\\Practical1\\Ex1.cs",
+              "RelativeDocumentMoniker": "Practical1\\Ex1.cs",
+              "ToolTip": "C:\\Users\\csgof\\source\\repos\\Practical1\\Practical1\\Ex1.cs",
+              "RelativeToolTip": "Practical1\\Ex1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:22:45.146Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

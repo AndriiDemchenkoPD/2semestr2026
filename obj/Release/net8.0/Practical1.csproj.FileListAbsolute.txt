@@ -1,0 +1,14 @@
+C:\Users\csgof\source\repos\Practical1\bin\Release\net8.0\Practical1.exe
+C:\Users\csgof\source\repos\Practical1\bin\Release\net8.0\Practical1.deps.json
+C:\Users\csgof\source\repos\Practical1\bin\Release\net8.0\Practical1.runtimeconfig.json
+C:\Users\csgof\source\repos\Practical1\bin\Release\net8.0\Practical1.dll
+C:\Users\csgof\source\repos\Practical1\bin\Release\net8.0\Practical1.pdb
+C:\Users\csgof\source\repos\Practical1\obj\Release\net8.0\Practical1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\csgof\source\repos\Practical1\obj\Release\net8.0\Practical1.AssemblyInfoInputs.cache
+C:\Users\csgof\source\repos\Practical1\obj\Release\net8.0\Practical1.AssemblyInfo.cs
+C:\Users\csgof\source\repos\Practical1\obj\Release\net8.0\Practical1.csproj.CoreCompileInputs.cache
+C:\Users\csgof\source\repos\Practical1\obj\Release\net8.0\Practical1.dll
+C:\Users\csgof\source\repos\Practical1\obj\Release\net8.0\refint\Practical1.dll
+C:\Users\csgof\source\repos\Practical1\obj\Release\net8.0\Practical1.pdb
+C:\Users\csgof\source\repos\Practical1\obj\Release\net8.0\Practical1.genruntimeconfig.cache
+C:\Users\csgof\source\repos\Practical1\obj\Release\net8.0\ref\Practical1.dll
