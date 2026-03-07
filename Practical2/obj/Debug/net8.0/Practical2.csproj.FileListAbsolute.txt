@@ -1,0 +1,14 @@
+C:\Users\csgof\source\repos\Practical2\Practical2\bin\Debug\net8.0\Practical2.exe
+C:\Users\csgof\source\repos\Practical2\Practical2\bin\Debug\net8.0\Practical2.deps.json
+C:\Users\csgof\source\repos\Practical2\Practical2\bin\Debug\net8.0\Practical2.runtimeconfig.json
+C:\Users\csgof\source\repos\Practical2\Practical2\bin\Debug\net8.0\Practical2.dll
+C:\Users\csgof\source\repos\Practical2\Practical2\bin\Debug\net8.0\Practical2.pdb
+C:\Users\csgof\source\repos\Practical2\Practical2\obj\Debug\net8.0\Practical2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\csgof\source\repos\Practical2\Practical2\obj\Debug\net8.0\Practical2.AssemblyInfoInputs.cache
+C:\Users\csgof\source\repos\Practical2\Practical2\obj\Debug\net8.0\Practical2.AssemblyInfo.cs
+C:\Users\csgof\source\repos\Practical2\Practical2\obj\Debug\net8.0\Practical2.csproj.CoreCompileInputs.cache
+C:\Users\csgof\source\repos\Practical2\Practical2\obj\Debug\net8.0\Practical2.dll
+C:\Users\csgof\source\repos\Practical2\Practical2\obj\Debug\net8.0\refint\Practical2.dll
+C:\Users\csgof\source\repos\Practical2\Practical2\obj\Debug\net8.0\Practical2.pdb
+C:\Users\csgof\source\repos\Practical2\Practical2\obj\Debug\net8.0\Practical2.genruntimeconfig.cache
+C:\Users\csgof\source\repos\Practical2\Practical2\obj\Debug\net8.0\ref\Practical2.dll
