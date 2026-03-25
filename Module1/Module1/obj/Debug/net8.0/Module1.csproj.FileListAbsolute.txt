@@ -1,0 +1,15 @@
+C:\Users\csgof\source\repos\Module1\Module1\bin\Debug\net8.0\Module1.exe
+C:\Users\csgof\source\repos\Module1\Module1\bin\Debug\net8.0\Module1.deps.json
+C:\Users\csgof\source\repos\Module1\Module1\bin\Debug\net8.0\Module1.runtimeconfig.json
+C:\Users\csgof\source\repos\Module1\Module1\bin\Debug\net8.0\Module1.dll
+C:\Users\csgof\source\repos\Module1\Module1\bin\Debug\net8.0\Module1.pdb
+C:\Users\csgof\source\repos\Module1\Module1\obj\Debug\net8.0\Module1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\csgof\source\repos\Module1\Module1\obj\Debug\net8.0\Module1.AssemblyInfoInputs.cache
+C:\Users\csgof\source\repos\Module1\Module1\obj\Debug\net8.0\Module1.AssemblyInfo.cs
+C:\Users\csgof\source\repos\Module1\Module1\obj\Debug\net8.0\Module1.csproj.CoreCompileInputs.cache
+C:\Users\csgof\source\repos\Module1\Module1\obj\Debug\net8.0\Module1.dll
+C:\Users\csgof\source\repos\Module1\Module1\obj\Debug\net8.0\refint\Module1.dll
+C:\Users\csgof\source\repos\Module1\Module1\obj\Debug\net8.0\Module1.pdb
+C:\Users\csgof\source\repos\Module1\Module1\obj\Debug\net8.0\Module1.genruntimeconfig.cache
+C:\Users\csgof\source\repos\Module1\Module1\obj\Debug\net8.0\ref\Module1.dll
+C:\Users\csgof\source\repos\Module1\Module1\bin\Debug\net8.0\textPD23.txt
